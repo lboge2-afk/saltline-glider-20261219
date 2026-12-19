@@ -1,0 +1,4 @@
+html, body { margin: 0; padding: 0; background: #10151c; height: 100%; }
+#stage { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; gap: 8px; }
+#view { width: min(1280px, 100vw); height: auto; display: block; background: #87b7d9; box-shadow: 0 12px 48px rgba(0,0,0,.55); }
+#help { color: #c8d4e2; font: 13px/1.4 system-ui, sans-serif; letter-spacing: .02em; }
